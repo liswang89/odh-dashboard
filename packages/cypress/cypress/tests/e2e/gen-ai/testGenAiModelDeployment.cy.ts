@@ -102,7 +102,7 @@ describe('Verify vLLM model deployment - Playground Integration', { testIsolatio
     {
       tags: [
         '@Sanity',
-        '@SanitySet1',
+        '@Tier1Set1',
         '@GenAI',
         '@ModelServing',
         '@Deployment',

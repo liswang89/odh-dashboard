@@ -92,6 +92,7 @@ describe('Modify Hardware Profile applied to a running Workbench', () => {
         '@Smoke',
         '@SmokeSet1',
         '@Tier1',
+        '@Tier1Set1',
         '@HardwareProfilesCI',
       ],
     },

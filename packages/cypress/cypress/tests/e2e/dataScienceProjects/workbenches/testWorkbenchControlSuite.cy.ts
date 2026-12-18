@@ -63,7 +63,7 @@ describe('Start, Stop, Launch and Delete a Workbench in RHOAI', () => {
     {
       tags: [
         '@Sanity',
-        '@SanitySet2',
+        '@Tier1Set2',
         '@ODS-1818',
         '@ODS-1823',
         '@ODS-1975',
@@ -143,7 +143,7 @@ describe('Start, Stop, Launch and Delete a Workbench in RHOAI', () => {
     {
       tags: [
         '@Sanity',
-        '@SanitySet2',
+        '@Tier1Set2',
         '@ODS-1818',
         '@ODS-1823',
         '@ODS-1975',

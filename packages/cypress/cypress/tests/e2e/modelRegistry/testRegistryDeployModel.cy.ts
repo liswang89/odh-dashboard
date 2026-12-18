@@ -209,7 +209,7 @@ describe('Verify models can be deployed from model registry', () => {
         '@ModelRegistryCI',
         '@TestRegistryDeployModel',
         '@Sanity',
-        '@SanitySet4',
+        '@Tier1Set4',
       ],
     },
     () => {

@@ -408,7 +408,7 @@ Tests are parameterized using tags and applied to the 'it' block:
 
 **Usage in tests:**
 ```javascript
-it('test name', { tags: ['@Sanity', '@SanitySet1', '@ODS-1931', '@Dashboard', '@Workbenches'] }, () => {})
+it('test name', { tags: ['@Sanity', '@Tier1Set1', '@ODS-1931', '@Dashboard', '@Workbenches'] }, () => {})
 ```
 
 ### CI Test Selection
@@ -434,7 +434,7 @@ Feature Store suites because those flows exercise dashboard egress to the pipeli
 server, Thanos, and Feast. Small impact sets run as explicit specs; larger sets use
 the narrowest available package CI tags. Deleting Cypress support code, or
 encountering a broad impact set that cannot be mapped to package CI tags, falls back
-to the canonical `@SmokeSet1`–`@SmokeSet5` and `@SanitySet1`–`@SanitySet5` tag
+to the canonical `@SmokeSet1`–`@SmokeSet5` and `@Tier1Set1`–`@Tier1Set5` tag
 groups. Tag jobs pass the planner-resolved spec list to Cypress, so unrelated specs
 are not loaded; the support-file registration filter still selects individual tests
 inside those specs by tag.
@@ -451,7 +451,7 @@ required specs still fail selection. Deleting or renaming a spec cannot
 remove the only remaining executable coverage for one of its CI tags.
 
 Reverse-impact selection recognizes workspace CI tags, the frontend CI tag map,
-and the canonical Smoke/Sanity sets. Nested upstream mocked suites are indexed
+and the canonical Smoke/Tier1 sets. Nested upstream mocked suites are indexed
 with their TypeScript import aliases so a mock-only helper does not trigger
 all-E2E fallback. This indexing does not register those suites in the central
 Cypress runner. If imports reachable from E2E specs or their support are unresolved
@@ -479,7 +479,7 @@ The **Cypress E2E CI selection for this PR** summary is limited to the CI tags a
 specs selected for the PR under test, including default regression when enabled.
 It is not a comprehensive test plan or full feature/release validation.
 The report explains each CI job's reason, tags or explicit specs,
-and planned executions, including why broad support changes need Smoke/Sanity
+and planned executions, including why broad support changes need Smoke/Tier1
 coverage and additional impacted specs. Counts may overlap across jobs. Build jobs
 prepare application assets and do not execute tests.
 

@@ -62,6 +62,7 @@ describe('Delete Hardware Profile applied to a resource', () => {
         '@Smoke',
         '@SmokeSet1',
         '@Tier1',
+        '@Tier1Set1',
         '@HardwareProfilesCI',
       ],
     },

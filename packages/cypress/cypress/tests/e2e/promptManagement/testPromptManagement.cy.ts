@@ -58,7 +58,7 @@ describe('Verify Prompt Management page', () => {
     {
       tags: [
         '@Sanity',
-        '@SanitySet1',
+        '@Tier1Set1',
         '@PromptManagement',
         '@MLflow',
         '@NonConcurrent',

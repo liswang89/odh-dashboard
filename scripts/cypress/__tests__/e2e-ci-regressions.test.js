@@ -177,7 +177,7 @@ it('tracks nested upstream mock consumers with their inherited TypeScript aliase
   assert.ok(sharedIndex.consumers[helper].includes(spec));
 });
 
-it('recognizes frontend CI tags and canonical Smoke/Sanity tags for support impact', (t) => {
+it('recognizes frontend CI tags and canonical Smoke/Tier1 tags for support impact', (t) => {
   const helper = `${cypress}/utils/storage.ts`;
   const sources = {
     [spec]: sourceFor(DEFAULT_TAG),
@@ -193,7 +193,7 @@ it('recognizes frontend CI tags and canonical Smoke/Sanity tags for support impa
   const ciTags = discoverCiTags(root);
   assert.ok(ciTags.includes('@StorageClassesCI'));
   assert.ok(ciTags.includes('@SmokeSet2'));
-  assert.ok(ciTags.includes('@SanitySet3'));
+  assert.ok(ciTags.includes('@Tier1Set3'));
   const consumers = Object.keys(sources).filter((file) => file !== spec);
   const plan = planFor({
     root,
